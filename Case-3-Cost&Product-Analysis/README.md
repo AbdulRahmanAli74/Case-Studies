@@ -9,9 +9,8 @@ Actual demand means customer orders. Shipments can understate demand during stoc
 | File | What is in it |
 |---|---|
 | Case Data Pack.pdf | Case brief, all five workbook tables, assignment guidance |
-| Cleaning Product Performance Report.pdf | The 500–750 word analysis and recommendations |
-| Calculations and Evidence Evaluation.pdf | Step-by-step calculations and evidence ratings |
-| README.md | This overview |
+| Cleaning Product Performance Report.pdf | analysis and recommendations |
+| README.md |  overview |
 
 ## Data in the pack
 1. **Demand and forecast:** Weeks 1–8 forecast, orders, shipments, last year, promotion flag, notes.
